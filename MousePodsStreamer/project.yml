@@ -1,0 +1,29 @@
+# XcodeGen project spec for MousePodsStreamer iOS app
+# Install XcodeGen: brew install xcodegen
+# Generate project: cd MousePodsStreamer && xcodegen generate
+
+name: MousePodsStreamer
+options:
+  bundleIdPrefix: com.mousepods
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  MousePodsStreamer:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: .
+        excludes:
+          - project.yml
+          - "*.md"
+    info:
+      path: Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mousepods.streamer
+        SWIFT_VERSION: "5.9"
+        DEVELOPMENT_TEAM: ""  # Set to your Apple Developer Team ID
+        CODE_SIGN_STYLE: Automatic
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"

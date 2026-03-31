@@ -1,0 +1,45 @@
+# Swift / Xcode build artifacts
+.build/
+*.o
+*.d
+*.swp
+*.lock
+.DS_Store
+
+# Xcode derived data & user settings
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# App bundle (built output — not source)
+MousePods.app/
+
+# iOS build products
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods / SPM
+Pods/
+.swiftpm/
+
+# Credentials / secrets
+*.p12
+*.mobileprovision
+*.certSigningRequest
+
+# macOS system files
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
